@@ -1,0 +1,13 @@
+prefix=C:/Users/bhama/OneDrive/Desktop/SUMMARIZER/venv/Library
+exec_prefix=C:/Users/bhama/OneDrive/Desktop/SUMMARIZER/venv/Library
+libdir=C:/Users/bhama/OneDrive/Desktop/SUMMARIZER/venv/Library/lib
+sharedlibdir=C:/Users/bhama/OneDrive/Desktop/SUMMARIZER/venv/Library/lib
+includedir=C:/Users/bhama/OneDrive/Desktop/SUMMARIZER/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
